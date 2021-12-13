@@ -2,4 +2,4 @@ You can download the snapshot distributions from the CI/CD pipeline. For this, p
 
 ### Important Notes
 
-Once the application is installed, you will need to change the permission of the application to `777` or change the ownership, otherwise, the OSGi framework will not be able to create folders inside it.
+Once the application is installed, you will need to change the permission of the application to `777` or change the ownership, otherwise, the OSGi framework will not be able to create the required directories inside it.
