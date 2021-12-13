@@ -1,4 +1,4 @@
-You can download the snapshot distributions from the CI/CD pipeline. For this, please go to the `Actions` tab and click on the latest CI build and you will find all the distributions for respective platforms.
+You can download the snapshot distributions from the CI/CD pipeline. For this, please go to the `Actions` tab and click on the latest CI build and you will find all the distributions for respective platforms from the `Artifacts` section.
 
 ### Important Notes
 
