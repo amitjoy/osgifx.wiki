@@ -7,4 +7,4 @@ To use the agent in the OSGi environment, you need to install `in.bytehue.osgifx
 
 #### Download Runtime Agent
 
-To download the snapshot version of the runtime agent, you can go to the `Actions` tab and click on the latest CI build and you will find all the distributions for respective platforms from the `Artifacts` section including the runtime agent.
+To download the snapshot version of the runtime agent, you can go to the [Actions](https://github.com/amitjoy/osgifx/actions) tab and click on the latest CI build and you will find all the distributions for respective platforms from the `Artifacts` section including the runtime agent.
